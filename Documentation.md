@@ -1,4 +1,4 @@
-## Documentation
+## Documentation structure
 * [UML Use case diagram](https://github.com/m-barnas/ice-hockey-manager/wiki/UML-Use-case-diagram)
 * [UML Class diagram](https://github.com/m-barnas/ice-hockey-manager/wiki/UML-Class-diagram)
 * [Authors](https://github.com/m-barnas/ice-hockey-manager/wiki/Authors)
