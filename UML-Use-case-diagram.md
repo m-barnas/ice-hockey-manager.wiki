@@ -1,1 +1,1 @@
-UML Use case diagram
+Use case diagram picture.
