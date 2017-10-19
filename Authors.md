@@ -1,4 +1,4 @@
-* Markéta Elederová, 445491
-* Martin Barnáš, 433523 - Team leader
-* Jakub Hruška, 445634
-* Lukáš Kotol, 433265
+* Markéta Elederová, 445491@mail.muni.cz
+* Martin Barnáš, 433523@mail.muni.cz - Team leader
+* Jakub Hruška, 445634@mail.muni.cz
+* Lukáš Kotol, 433265@mail.muni.cz
