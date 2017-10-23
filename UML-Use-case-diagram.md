@@ -1,1 +1,1 @@
-![doc/UseCaseDiagram.pdf](https://github.com/m-barnas/ice-hockey-manager/blob/jhruska-milestone-1/doc/UseCaseDiagram.pdf)
+[Use Case Diagram](https://github.com/m-barnas/ice-hockey-manager/blob/jhruska-milestone-1/doc/UseCaseDiagram.pdf)
