@@ -1,1 +1,1 @@
-Class diagram picture.
+![UML class diagram](https://github.com/m-barnas/ice-hockey-manager/blob/master/doc/entity_class_diagram.png)
